@@ -19,11 +19,7 @@ python -c "open('test.raw', 'wb').write(b'\x00' \* 1024)"
 
 ## Как запустить
 
-# Установка зависимостей из файла requirements.txt
-
 pip install -r requirements.txt
-
-# Установка основного движка Volatility 3
 
 pip install volatility3
 Важно: После установки убедитесь, что утилита vol доступна в терминале. Проверьте командой:
